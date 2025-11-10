@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beat Bangers | Vadodara Party Organizers</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:"Poppins",sans-serif;
+      background:#000;
+      color:#fff;
+      overflow-x:hidden;
+      scroll-behavior:smooth;
+      position:relative;
+    }
+
+    /* BACKGROUND WATERMARK */
+    body::before{
+      content:"Beat Bangers";
+      position:fixed;
+      top:50%; left:50%;
+      transform:translate(-50%,-50%) rotate(-15deg);
+      font-size:14rem;
+      font-weight:700;
+      color:rgba(255,0,127,0.05);
+      letter-spacing:5px;
+      z-index:-1;
+      pointer-events:none;
+      text-shadow:0 0 30px rgba(255,0,127,0.1);
+      animation:pulse 6s ease-in-out infinite alternate;
+    }
+    @keyframes pulse{
+      from{opacity:0.05;transform:translate(-50%,-50%) rotate(-15deg) scale(1);}
+      to{opacity:0.15;transform:translate(-50%,-50%) rotate(-15deg) scale(1.05);}
+    }
+
+    /* HEADER */
+    header{
+      position:fixed;top:0;width:100%;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:1rem 3rem;
+      background:rgba(0,0,0,0.8);
+      backdrop-filter:blur(10px);
+      z-index:10;
+    }
+    .logo{color:#ff007f;font-size:1.6rem;font-weight:700;text-shadow:0 0 10px #ff007f;}
+    nav a{
+      color:#fff;text-decoration:none;margin-left:25px;transition:0.3s;
+    }
+    nav a:hover{color:#ff007f;}
+
+    /* HERO */
+    .hero{
+      height:90vh;
+      display:flex;align-items:center;justify-content:center;text-align:center;
+      background:linear-gradient(135deg,#0b0b0b,#1a1a1a);
+      position:relative;
+    }
+    .hero-content{
+      animation:fadeIn 2s ease forwards;
+    }
+    .hero h1{
+      font-size:3.8rem;color:#ff007f;text-shadow:0 0 30px #ff007f;
+      animation:glow 3s ease-in-out infinite alternate;
+    }
+    .hero p{margin-top:1rem;font-size:1.2rem;color:#ddd;}
+    .btn{
+      display:inline-block;margin-top:2rem;padding:0.8rem 1.6rem;
+      background:#ff007f;border-radius:30px;color:#fff;text-decoration:none;
+      box-shadow:0 0 15px #ff007f;transition:0.3s;
+    }
+    .btn:hover{background:#ff3399;transform:scale(1.05);}
+
+    /* SECTIONS */
+    section{padding:6rem 2rem;text-align:center;}
+    h2{color:#ff007f;margin-bottom:2rem;text-shadow:0 0 15px #ff007f;}
+    .event{
+      background:rgba(255,255,255,0.05);
+      border-radius:12px;
+      max-width:800px;
+      margin:2rem auto;
+      box-shadow:0 0 20px rgba(255,0,127,0.2);
+      overflow:hidden;
+      transition:transform 0.4s;
+    }
+    .event:hover{transform:scale(1.02);}
+    .event img{
+      width:100%;
+      max-height:280px;
+      object-fit:cover;
+    }
+    .event-content{padding:1.2rem;}
+    .event-content h3{color:#ff007f;margin-bottom:0.8rem;}
+    .event-content p{color:#ccc;line-height:1.5;margin-bottom:0.5rem;}
+
+    .about p{
+      max-width:800px;margin:1rem auto;color:#ccc;line-height:1.6;
+    }
+
+    /* CONTACT / FORM */
+    form{
+      max-width:400px;margin:2rem auto;
+      display:flex;flex-direction:column;gap:1rem;
+    }
+    input,textarea{
+      background:#1c1c1c;color:#fff;border:none;border-radius:6px;
+      padding:0.8rem;
+    }
+    textarea{height:100px;resize:none;}
+    button{
+      background:#ff007f;border:none;border-radius:25px;padding:0.8rem;
+      color:#fff;font-weight:600;cursor:pointer;
+      box-shadow:0 0 15px #ff007f;transition:0.3s;
+    }
+    button:hover{background:#ff3399;transform:scale(1.05);}
+
+    #thankYouMsg{
+      display:none;
+      color:#ff007f;
+      font-weight:600;
+      margin-top:1rem;
+      text-align:center;
+    }
+
+    /* FOOTER */
+    footer{background:#000;text-align:center;padding:1rem;color:#888;}
+
+    /* ANIMATIONS */
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);} }
+    @keyframes glow{from{text-shadow:0 0 15px #ff007f;}to{text-shadow:0 0 30px #ff3399;} }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      .hero h1{font-size:2.6rem;}
+      .event img{max-height:200px;}
+      body::before{font-size:6rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Beat Bangers</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Beat Bangers</h1>
+      <p>Vadodara’s Party Pulse | Where Every Night Becomes a Memory</p>
+      <a href="#events" class="btn">Explore Events</a>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>🔥 Upcoming Event</h2>
+    <div class="event">
+      <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=1000&q=80" alt="Pre New Year Party">
+      <div class="event-content">
+        <h3>Pre-New Year Party 2025</h3>
+        <p><strong>Date:</strong> 27 December 2025</p>
+        <p><strong>Venue:</strong> Venue would be announced soon on our Insta page @beat.bangerss</p>
+        <p>Countdown with the Beat Bangers! Let’s close 2025 with mesmerizing lights, thumping basslines, and unforgettable vibes — all at our iconic Vadodara venue.</p>
+        <p><strong>🎟️ Tickets will be out soon — by the first week of December!</strong></p>
+      </div>
+    </div>
+
+    <h2>✨ Our Previous Party</h2>
+    <div class="event">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80" alt="Diwali Party">
+      <div class="event-content">
+        <h3>Diwali Party 2025 – 3249 Boscage, Vadodara</h3>
+        <p>Our Diwali Party 2025 lit up Vadodara! Bright beats, neon decor, and a packed floor made it an unforgettable night — the true start of Beat Bangers’ journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Beat Bangers</h2>
+    <p>Beat Bangers is a fresh party collective born in Vadodara in 2025. We craft high-energy events with soothing vibes and modern style — bringing people together through music, lights & good energy.</p>
+    <p>Our goal is to create memories that last forever — one beat at a time.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Register for Party</h2>
+    <p>Interested in collaborating or attending our next event? Send us a message or register for the Pre-New Year Party!</p>
+
+    <form id="contactForm" action="https://formspree.io/f/yourFormID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message (optional)"></textarea>
+      <button type="submit">Send / Register</button>
+    </form>
+
+    <p id="thankYouMsg">Thank you for registering! We’ll reach out soon.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Beat Bangers | Vadodara Parties & Events | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const thankYou = document.getElementById('thankYouMsg');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault(); // prevent default submission
+      fetch(form.action, {
+        method: form.method,
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(response => {
+        if(response.ok){
+          form.style.display = 'none';
+          thankYou.style.display = 'block';
+        } else {
+          alert('Oops! There was a problem. Try again.');
+        }
+      }).catch(error => {
+        alert('Oops! There was a problem. Try again.');
+      });
+    });
+  </script>
+
+</body>
+</html>
